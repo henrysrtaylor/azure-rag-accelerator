@@ -22,8 +22,9 @@ A modular Retrieval-Augmented Generation (RAG) solution built on Azure AI servic
 - Data: Load documents into the local directory and send them to Data Lake
 - Tests: Mocked unit tests covering core RAG behavior without requiring Azure resources
 
-## 📈 Future Roadmap
-- Async I/O — Convert Azure API calls and pipeline execution to async, enabling concurrent request handling.
+## 💡 Potential Improvements
+Ideas for future exploration; not currently planned.
+- Concurrent guardrail checks — Run independent checks asynchronously to reduce pipeline latency.
 
 ## 📂 Project Structure
 
