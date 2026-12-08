@@ -24,7 +24,10 @@ A modular Retrieval-Augmented Generation (RAG) solution built on Azure AI servic
 
 ## 💡 Potential Improvements
 Ideas for future exploration; not currently planned.
+
 - Concurrent guardrail checks — Run independent checks asynchronously to reduce pipeline latency.
+- Multiple knowledge sources — Retrieve information from additional sources.
+- GraphRAG — Explore graph-based retrieval for questions involving relationships between entities.
 
 ## 📂 Project Structure
 
